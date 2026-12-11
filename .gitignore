@@ -1,0 +1,24 @@
+# Never commit secrets or cloud credentials
+.env
+*.pem
+*.key
+*credentials*
+.aws/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / Node
+__pycache__/
+venv/
+node_modules/
